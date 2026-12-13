@@ -1,0 +1,23 @@
+# Cached HTML responses
+cache/
+
+# Generated exports
+exports/
+courses_export.json
+courses_export.md
+courses_export.docx
+*.docx
+
+# Python & environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+tests/
+.venv/
+venv/
+env/
+AGENTS.md
+
+# Environment variables
+.env
+.env.*

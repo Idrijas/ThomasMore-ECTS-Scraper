@@ -1,0 +1,100 @@
+====================================================================
+  THOMAS MORE ECTS COURSE SCRAPER - BEGINNER TUTORIAL
+====================================================================
+
+What does this tool do?
+-----------------------
+It downloads all course descriptions, ECTS credits, learning activities,
+and assessment details for your Thomas More study programme and saves
+them into a clean Word document (.docx), Markdown (.md), and JSON file.
+
+This is useful for:
+- Describing your courses on a resume / CV or LinkedIn profile
+- Getting a complete overview of your entire programme in one file
+
+
+STEP 1: Install Python (one-time setup) <-- if you don't have python installed on your pc
+---------------------------------------
+1. Go to: https://www.python.org/downloads/
+2. Download and open the Python installer.
+3. VERY IMPORTANT (Windows): At the bottom of the first installer
+   screen, CHECK the box that says:
+      [x] Add python.exe to PATH
+   Then click "Install Now".
+
+
+STEP 2: Download and unzip this project
+---------------------------------------
+If you downloaded this from GitHub:
+1. On the GitHub page, click the green "<> Code" button.
+2. Click "Download ZIP".
+3. Right-click the downloaded .zip file -> click "Extract All..."
+   (on Mac, just double-click the .zip file).
+4. Open the extracted folder.
+
+
+STEP 3: Copy your Thomas More programme link
+--------------------------------------------
+1. Open the Thomas More ECTS programme guide in your browser:
+   - English: https://onderwijsaanbod.thomasmore.be/opleidingen/e/
+   - Dutch:   https://onderwijsaanbod.thomasmore.be/opleidingen/n/
+2. Click on your study programme (and select your stages/specialisation
+   if applicable).
+3. Copy the full web address (URL) from your browser's address bar.
+   Example:
+   https://onderwijsaanbod.thomasmore.be/opleidingen/e/SC_53605009?faseIds=1%2C2%2C3&ids=5360501057308577
+
+
+STEP 4: Run the scraper
+-----------------------
+On Windows:
+1. Double-click the file named "run.bat" in this folder.
+   (If Windows Defender shows a popup, click "More info" -> "Run anyway".)
+2. The first time you run it, it will automatically set up Python
+   packages (this takes ~15-30 seconds).
+3. When it asks:
+      Enter your Thomas More programme URL:
+   Right-click (or press Ctrl+V) to paste your link, then press Enter.
+4. If your programme has multiple tracks/majors/start months, it will
+   show a numbered list like:
+      1. Major International Business and Trade - Start September
+      2. Major International Business and Trade - Initially start(ed) in February
+      ...
+      0. All tracks
+   Type the number of your track (for example: 1) and press Enter.
+5. Wait until it says "Done!".
+
+On Mac / Linux:
+1. Open Terminal in this folder.
+2. Run:  chmod +x run.sh && ./run.sh
+3. Follow the same prompts as above.
+
+
+STEP 5: Open your exported files
+--------------------------------
+Open the "exports" folder inside this project folder. You will find:
+- courses_export.docx  -> Open this in Microsoft Word or Google Docs!
+- courses_export.md    -> Markdown version
+- courses_export.json  -> Raw data
+
+
+Troubleshooting
+---------------
+- "'python' was not found":
+  Re-run the Python installer and make sure "Add python.exe to PATH"
+  is checked, then restart your computer or terminal.
+- "Scraping this URL is blocked by Thomas More's robots.txt":
+  Some archived or restricted pages cannot be scraped automatically.
+  Check the official Thomas More programme guide or contact Thomas More.
+- Want to scrape a different programme later?
+  Just double-click "run.bat" again and paste the new link. Note that
+  the files in "exports/" will be overwritten with the new programme.
+
+
+Disclaimer
+----------
+This is an independent student utility made with the help of Antigravity.
+It is NOT affiliated with Thomas More University of Applied Sciences.
+Always verify official ECTS, schedules, and assessments on the official
+Thomas More programme guide.
+====================================================================
