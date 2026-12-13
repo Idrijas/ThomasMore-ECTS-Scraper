@@ -14,7 +14,7 @@ GitHub repository: [Idrijas/ThomasMore-ECTS-Scraper](https://github.com/Idrijas/
 
 ---
 
-## Beginner Guide (No Coding or GitHub Experience Needed)
+## Beginner Tutorial & Guide
 
 *(You can also read these same steps offline in [`TUTORIAL.txt`](TUTORIAL.txt).)*
 
@@ -23,11 +23,16 @@ GitHub repository: [Idrijas/ThomasMore-ECTS-Scraper](https://github.com/Idrijas/
 2. Open the installer.
 3. **Important (Windows):** On the first screen, **check the box `Add python.exe to PATH`** at the bottom, then click **Install Now**.
 
+![Check Add python.exe to PATH during installation](assets/step1-python-path.png)
+![Check Add python.exe to PATH during installation through customization](assets/step1-python-path-1.png)
+
 ### Step 2: Download this project from GitHub
 1. On this GitHub page, click the green **`<> Code`** button near the top right.
 2. Click **`Download ZIP`**.
 3. Right-click the downloaded `.zip` file and choose **Extract All...** (on Mac, double-click the `.zip` file).
 4. Open the extracted folder.
+
+![Click Code and Download ZIP on GitHub](assets/step2-github-download-zip.png)
 
 ### Step 3: Copy your Thomas More programme link
 1. Open the Thomas More programme guide in your browser:
@@ -38,6 +43,8 @@ GitHub repository: [Idrijas/ThomasMore-ECTS-Scraper](https://github.com/Idrijas/
    ```text
    https://onderwijsaanbod.thomasmore.be/opleidingen/e/SC_53605009?faseIds=1%2C2%2C3&ids=5360501057308577
    ```
+
+![Copy link from ects website searchbar](assets/step3-copy-program-url.png)
 
 ### Step 4: Run the scraper
 - **On Windows:** Double-click **`run.bat`** inside the extracted folder.
@@ -61,11 +68,15 @@ When the window asks:
    Type the number of your track (e.g. `1`) and press `Enter`.
 3. Wait until it says **`Done!`**.
 
+![terminal input: ects link & specific course](assets/step4-run-bat-terminal.png)
+
 ### Step 5: Open your results
 Open the **`exports`** folder inside the project folder:
 - `exports/courses_export.docx` — **Word document** with a summary table at the top and full course details below.
 - `exports/courses_export.md` — Markdown version.
 - `exports/courses_export.json` — Raw structured JSON data.
+
+![exports folder with all your scraped course data](assets/step5-exports-folder.png)
 
 ---
 
