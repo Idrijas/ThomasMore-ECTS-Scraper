@@ -1,4 +1,6 @@
 # Thomas More ECTS Programme & Syllabus Scraper
+![Platform](https://img.shields.io/badge/platform-linux%20%7C%20macos%20%7C%20windows-lightgrey)
+
 
 An independent student utility for fetching public programme and syllabus pages (English and Dutch) from `onderwijsaanbod.thomasmore.be` and exporting them into structured **Word (`.docx`)**, **Markdown (`.md`)**, and **JSON** files.
 
